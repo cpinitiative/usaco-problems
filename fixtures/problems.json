@@ -16,7 +16,7 @@
     },
     "input": "ctiming.in",
     "output": "ctiming.out",
-    "testData": "https://usaco.org/current/data/ctiming.zip",
+    "testData": "ctiming.zip",
     "solution": "https://usaco.org/current/data/sol_ctiming.html",
     "samples": [
       {
@@ -42,7 +42,7 @@
     },
     "input": "trapped.in",
     "output": "trapped.out",
-    "testData": "https://usaco.org/current/data/trapped_silver.zip",
+    "testData": "trapped_silver.zip",
     "solution": "https://usaco.org/current/data/sol_trapped_silver.html",
     "samples": [
       {
@@ -89,7 +89,7 @@
     },
     "input": "stdin",
     "output": "stdout",
-    "testData": "https://usaco.org/current/data/prob1_bronze_season26contest1.zip",
+    "testData": "prob1_bronze_season26contest1.zip",
     "solution": "https://usaco.org/current/data/sol_prob1_bronze_season26contest1.html",
     "samples": [
       {
@@ -120,7 +120,7 @@
     "input": "stdin",
     "output": "stdout",
     "timeLimitMs": 2500,
-    "testData": "https://usaco.org/current/data/prob2_platinum_open26.zip",
+    "testData": "prob2_platinum_open26.zip",
     "solution": "https://usaco.org/current/data/sol_prob2_platinum_season26open.html",
     "samples": [
       {

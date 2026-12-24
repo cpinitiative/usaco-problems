@@ -55,7 +55,7 @@ function parseContest(html: string) {
       // Two interactive problems have no test data
       const [, id, testData, solution] = find(
         row,
-        /^(\d+)'>View problem<\/a>(?:[^<]*<a href='([^']+)'>Test data<\/a>)?[^<]*<a href='([^']+)'>Solution<\/a>/
+        /^(\d+)'>View problem<\/a>(?:[^<]*<a href='current\/data\/([^'\/]+)'>Test data<\/a>)?[^<]*<a href='([^']+)'>Solution<\/a>/
       );
       return {
         id: Number(id),
@@ -65,7 +65,7 @@ function parseContest(html: string) {
           contest,
           division,
         },
-        testData: testData && new URL(testData, SITE).href,
+        testData,
         solution: new URL(solution, SITE).href,
       };
     });

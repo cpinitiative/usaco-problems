@@ -1,6 +1,10 @@
 # usaco-problems
 
-`problems.json` has all problems of USACO's contests since November 2011: contest, division, name, samples, input and output files, time limit, and links to the statement, test data and official solution. [ProblemData.ts](ProblemData.ts) describes the fields. USACO Guide, its IDE and its judge use the file.
+`problems.json` has all problems of USACO's contests since November 2011: contest, division, name, samples, input and output files, time limit, the name of the zip with the test data, and links to the statement and the official solution. [ProblemData.ts](ProblemData.ts) describes the fields. USACO Guide, its IDE and its judge use the file.
+
+## Test data
+
+`testData` is only a file name and not a link, so that no program downloads from usaco.org by accident. It's a small site. The zips are in the Modal volume `judge-test-data` (workspace `cpinitiative`, environment `claude`), and judges should read them there. Only the [update of our judge](https://github.com/cpinitiative/online-judge-modal/blob/main/update.py) gets them from usaco.org: each one once, and again if USACO corrects it.
 
 ## How it stays up to date
 

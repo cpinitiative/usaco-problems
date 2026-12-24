@@ -102,6 +102,7 @@ const MISSING: [string, RegExp][] = [
   ['training', /<p>.+<\/p>/s],
   ['season26open', /USACO 2026/g],
   ['season26open', /platinum/],
+  ['season26open', /current\/data/],
   ['season26open', /Solution/],
   ['season26contest1results', /viewproblem2/],
   ['1603', /<\/html>/],
