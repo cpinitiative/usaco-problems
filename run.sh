@@ -1,1 +1,0 @@
-npx ts-node --skipProject usaco_util.ts
