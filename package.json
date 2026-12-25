@@ -2,9 +2,9 @@
   "name": "usaco-problems",
   "version": "1.0.0",
   "description": "Metadata for past USACO problems.",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
@@ -15,16 +15,5 @@
   "bugs": {
     "url": "https://github.com/cpinitiative/usaco-problems/issues"
   },
-  "homepage": "https://github.com/cpinitiative/usaco-problems#readme",
-  "dependencies": {
-    "algoliasearch": "^4.22.0",
-    "axios": "^1.6.2",
-    "prettier": "^3.1.1",
-    "ts-node": "^10.9.2",
-    "tsc": "^2.0.4"
-  },
-  "devDependencies": {
-    "@types/node": "^20.10.5",
-    "typescript": "^5.3.3"
-  }
+  "homepage": "https://github.com/cpinitiative/usaco-problems#readme"
 }

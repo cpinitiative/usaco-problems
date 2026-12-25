@@ -1,0 +1,26 @@
+# Started by update-usaco.yml in usaco-guide. It has no schedule of its own because
+# GitHub turns schedules off in repositories without commits for 60 days.
+name: Update
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node update.ts
+      - name: Commit
+        run: |
+          git diff --quiet && exit
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'Update problems.json'
+          git push
